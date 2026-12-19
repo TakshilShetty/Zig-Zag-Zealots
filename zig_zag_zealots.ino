@@ -7,7 +7,7 @@
 #include <esp_arduino_version.h>
 
 const char* ssid = "LightSeekingRobot";
-const char* password = "robot1234";
+const char* password = "YOUR_PASSWORD";
 WebServer server(80);
 
 const int LDR_PIN = 34, TRIG_PIN = 18, ECHO_PIN = 19;
