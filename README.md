@@ -103,11 +103,6 @@ light-seeking movement.
 The ESP32 creates its own Wi-Fi access point and hosts
 a web dashboard.
 
-| Parameter | Value |
-|---|---|
-| Wi-Fi Name | LightSeekingRobot |
-| Password | robot1234 |
-| Dashboard IP | 192.168.4.1 |
 
 The dashboard displays:
 
